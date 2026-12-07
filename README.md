@@ -9,6 +9,7 @@ Codveda_ML_Internship/
 ├── Level_1_Task_1_Data_Preprocessing.py
 ├── Level_1_Task_2_Linear_Regression.py
 ├── Level_1_Task_3_KNN_Classification.py
+├── Level_2_Task_1_Logistic_Regression.py
 ├── iris.csv
 ├── README.md
 ├── .gitignore
@@ -18,4 +19,5 @@ Codveda_ML_Internship/
     ├── y_train.csv
     ├── y_test.csv
     ├── task2_linear_regression.png
-    └── task3_knn_confusion_matrix.png
+    ├── task3_knn_confusion_matrix.png
+    └── level2_task1_logistic_regression_confusion_matrix.png
