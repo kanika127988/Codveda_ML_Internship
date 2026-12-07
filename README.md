@@ -8,6 +8,7 @@ Repository for tasks completed during the **Machine Learning Internship** at **C
 Codveda_ML_Internship/
 ├── Level_1_Task_1_Data_Preprocessing.py
 ├── Level_1_Task_2_Linear_Regression.py
+├── Level_1_Task_3_KNN_Classification.py
 ├── iris.csv
 ├── README.md
 ├── .gitignore
@@ -16,5 +17,5 @@ Codveda_ML_Internship/
     ├── X_test_scaled.csv
     ├── y_train.csv
     ├── y_test.csv
-    └── task2_linear_regression.png
-    
+    ├── task2_linear_regression.png
+    └── task3_knn_confusion_matrix.png
