@@ -79,6 +79,6 @@ ax.set_ylabel("True Label")
 ax.set_title("Logistic Regression Confusion Matrix")
 plt.tight_layout()
 
-plot_path = output_dir / "task4_logistic_regression_confusion_matrix.png"
+plot_path = output_dir / "level2_task1_logistic_regression_confusion_matrix.png"
 plt.savefig(plot_path, dpi=150)
 print(f"Saved plot to {plot_path}")
