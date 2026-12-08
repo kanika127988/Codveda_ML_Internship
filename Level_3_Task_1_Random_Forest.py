@@ -36,12 +36,12 @@ scaler = StandardScaler()
 X_train_scaled = scaler.fit_transform(X_train)
 X_test_scaled = scaler.transform(X_test)
 
-# 4. Train Random Forest classifier and evaluate with 5-fold CV
+# 4. Train Random Forest classifier and run 5-fold cross-validation
 model = RandomForestClassifier(n_estimators=100, random_state=42)
 cv_scores = cross_val_score(model, X_train_scaled, y_train, cv=5, scoring="accuracy")
 model.fit(X_train_scaled, y_train)
 
-# 5. Evaluate on test set
+# 5. Evaluate predictions on the test set
 y_pred = model.predict(X_test_scaled)
 acc = accuracy_score(y_test, y_pred)
 weighted_f1 = f1_score(y_test, y_pred, average="weighted")
@@ -55,7 +55,9 @@ print(f"Test Accuracy: {acc:.4f}")
 print(f"Test Weighted F1-Score: {weighted_f1:.4f}")
 print("\nFeature Importances:")
 for feat, imp in sorted(
-    zip(feature_cols, model.feature_importances_), key=lambda item: item[1], reverse=True
+    zip(feature_cols, model.feature_importances_),
+    key=lambda item: item[1],
+    reverse=True,
 ):
     print(f"  {feat}: {imp:.4f}")
 print("\nConfusion Matrix:")
