@@ -13,6 +13,7 @@ Codveda_ML_Internship/
 ├── Level_2_Task_2_Decision_Tree.py
 ├── Level_2_Task_3_KMeans_Clustering.py
 ├── Level_3_Task_1_Random_Forest.py
+├── Level_3_Task_2_SVM_Classification.py
 ├── iris.csv
 ├── README.md
 ├── .gitignore
@@ -29,4 +30,6 @@ Codveda_ML_Internship/
     ├── level2_task3_kmeans_elbow.png
     ├── level2_task3_kmeans_clusters.png
     ├── level3_task1_random_forest_confusion_matrix.png
-    └── level3_task1_random_forest_feature_importance.png
+    ├── level3_task1_random_forest_feature_importance.png
+    ├── level3_task2_svm_confusion_matrix.png
+    └── level3_task2_svm_decision_boundary.png
